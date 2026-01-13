@@ -1,0 +1,127 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\S\u0259may\u0259\\source\\repos\\sim16\\sim16\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EB068737-5DE0-4A01-8EB6-65E4DCB9A001}|sim16\\sim16.csproj|c:\\users\\s\u0259may\u0259\\source\\repos\\sim16\\sim16\\sim16\\areas\\admin\\controllers\\trainercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB068737-5DE0-4A01-8EB6-65E4DCB9A001}|sim16\\sim16.csproj|solutionrelative:sim16\\areas\\admin\\controllers\\trainercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB068737-5DE0-4A01-8EB6-65E4DCB9A001}|sim16\\sim16.csproj|c:\\users\\s\u0259may\u0259\\source\\repos\\sim16\\sim16\\sim16\\areas\\admin\\views\\trainer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EB068737-5DE0-4A01-8EB6-65E4DCB9A001}|sim16\\sim16.csproj|solutionrelative:sim16\\areas\\admin\\views\\trainer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB068737-5DE0-4A01-8EB6-65E4DCB9A001}|sim16\\sim16.csproj|c:\\users\\s\u0259may\u0259\\source\\repos\\sim16\\sim16\\sim16\\areas\\admin\\views\\trainer\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EB068737-5DE0-4A01-8EB6-65E4DCB9A001}|sim16\\sim16.csproj|solutionrelative:sim16\\areas\\admin\\views\\trainer\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB068737-5DE0-4A01-8EB6-65E4DCB9A001}|sim16\\sim16.csproj|c:\\users\\s\u0259may\u0259\\source\\repos\\sim16\\sim16\\sim16\\areas\\admin\\views\\trainer\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EB068737-5DE0-4A01-8EB6-65E4DCB9A001}|sim16\\sim16.csproj|solutionrelative:sim16\\areas\\admin\\views\\trainer\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB068737-5DE0-4A01-8EB6-65E4DCB9A001}|sim16\\sim16.csproj|c:\\users\\s\u0259may\u0259\\source\\repos\\sim16\\sim16\\sim16\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EB068737-5DE0-4A01-8EB6-65E4DCB9A001}|sim16\\sim16.csproj|solutionrelative:sim16\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB068737-5DE0-4A01-8EB6-65E4DCB9A001}|sim16\\sim16.csproj|c:\\users\\s\u0259may\u0259\\source\\repos\\sim16\\sim16\\sim16\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EB068737-5DE0-4A01-8EB6-65E4DCB9A001}|sim16\\sim16.csproj|solutionrelative:sim16\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\S\u0259may\u0259\\source\\repos\\sim16\\sim16\\sim16\\Areas\\Admin\\Views\\Trainer\\Index.cshtml",
+              "RelativeDocumentMoniker": "sim16\\Areas\\Admin\\Views\\Trainer\\Index.cshtml",
+              "ToolTip": "C:\\Users\\S\u0259may\u0259\\source\\repos\\sim16\\sim16\\sim16\\Areas\\Admin\\Views\\Trainer\\Index.cshtml",
+              "RelativeToolTip": "sim16\\Areas\\Admin\\Views\\Trainer\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB4AAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-13T21:33:37.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\S\u0259may\u0259\\source\\repos\\sim16\\sim16\\sim16\\Areas\\Admin\\Views\\Trainer\\Update.cshtml",
+              "RelativeDocumentMoniker": "sim16\\Areas\\Admin\\Views\\Trainer\\Update.cshtml",
+              "ToolTip": "C:\\Users\\S\u0259may\u0259\\source\\repos\\sim16\\sim16\\sim16\\Areas\\Admin\\Views\\Trainer\\Update.cshtml",
+              "RelativeToolTip": "sim16\\Areas\\Admin\\Views\\Trainer\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-13T21:31:35.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TrainerController.cs",
+              "DocumentMoniker": "C:\\Users\\S\u0259may\u0259\\source\\repos\\sim16\\sim16\\sim16\\Areas\\Admin\\Controllers\\TrainerController.cs",
+              "RelativeDocumentMoniker": "sim16\\Areas\\Admin\\Controllers\\TrainerController.cs",
+              "ToolTip": "C:\\Users\\S\u0259may\u0259\\source\\repos\\sim16\\sim16\\sim16\\Areas\\Admin\\Controllers\\TrainerController.cs",
+              "RelativeToolTip": "sim16\\Areas\\Admin\\Controllers\\TrainerController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAKsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T16:57:01.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\S\u0259may\u0259\\source\\repos\\sim16\\sim16\\sim16\\Areas\\Admin\\Views\\Trainer\\Create.cshtml",
+              "RelativeDocumentMoniker": "sim16\\Areas\\Admin\\Views\\Trainer\\Create.cshtml",
+              "ToolTip": "C:\\Users\\S\u0259may\u0259\\source\\repos\\sim16\\sim16\\sim16\\Areas\\Admin\\Views\\Trainer\\Create.cshtml",
+              "RelativeToolTip": "sim16\\Areas\\Admin\\Views\\Trainer\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-13T12:13:12.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\S\u0259may\u0259\\source\\repos\\sim16\\sim16\\sim16\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "sim16\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\S\u0259may\u0259\\source\\repos\\sim16\\sim16\\sim16\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "sim16\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAgBAAAAAAAAAAAAAB4BAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-13T10:19:56.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\S\u0259may\u0259\\source\\repos\\sim16\\sim16\\sim16\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "sim16\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\S\u0259may\u0259\\source\\repos\\sim16\\sim16\\sim16\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "sim16\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-13T10:15:47.545Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
