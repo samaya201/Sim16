@@ -135,14 +135,15 @@ public class TrainerController : Controller
     {
         await SendCategoriesWithViewBag();
 
-
         if (!ModelState.IsValid)
             return View(vm);
-
+        //Find trainer for update
         var existTrainer = await _context.Trainers.FindAsync(vm.Id);
 
         if (existTrainer is null)
             return BadRequest();
+
+        //Category check
         
         var isExistCategory = await _context.Categories.AnyAsync(x => x.Id == vm.CategoryId);
 
@@ -151,8 +152,8 @@ public class TrainerController : Controller
             ModelState.AddModelError("CategoryId", "This category id not found!");
             return View(vm);
         }
-
-        if (!vm.Image?.CheckSize(2) ?? false)
+        //Image  size check
+        if (!vm.Image?.CheckSize(3) ?? false)
         {
             ModelState.AddModelError("Image", "Image size must be less than 2mb!");
             return View(vm);
@@ -164,6 +165,7 @@ public class TrainerController : Controller
             ModelState.AddModelError("Image", "File  must be image type!");
             return View(vm);
         }
+        //Update
 
         existTrainer.FullName = vm.FullName;
         existTrainer.Description = vm.Description;

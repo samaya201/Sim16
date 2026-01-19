@@ -906,4 +906,3 @@ wwwroot\lib\jquery\dist\jquery.min.js
 wwwroot\lib\jquery\dist\jquery.min.map
 wwwroot\lib\jquery\LICENSE.txt
 wwwroot\images\IMG_2012.jpg
-wwwroot\images\97232501-71fa-4e6e-ad8a-3062b7bf6bceIMG_2012.jpg

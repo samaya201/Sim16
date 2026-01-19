@@ -526,3 +526,4 @@ C:\Users\Səmayə\source\repos\sim16\sim16\sim16\obj\Debug\net8.0\refint\sim16.d
 C:\Users\Səmayə\source\repos\sim16\sim16\sim16\obj\Debug\net8.0\sim16.pdb
 C:\Users\Səmayə\source\repos\sim16\sim16\sim16\obj\Debug\net8.0\sim16.genruntimeconfig.cache
 C:\Users\Səmayə\source\repos\sim16\sim16\sim16\obj\Debug\net8.0\ref\sim16.dll
+C:\Users\Səmayə\source\repos\sim16\sim16\sim16\obj\Debug\net8.0\sim16.sourcelink.json
